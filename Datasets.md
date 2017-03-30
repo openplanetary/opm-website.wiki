@@ -21,16 +21,16 @@ Previous Mars Landing Sites | `mars_landing_sites`                | *
 
 ## Landing ellipses
 
-Name                        | table_name                                   | cartodb_id
-:-------------------------- | :------------------------------------------- | :-----------
-Aram Dorsum                 | `exols_exomars_landing_sites_ellipses_union` | `1`
-                            | `exols_exomars_landing_sites_ellipses_2018`  | `(1,6)`
-Hypanis Vallis              | `exols_exomars_landing_sites_ellipses_union` | `12`
-                            | `exols_exomars_landing_sites_ellipses_2018`  | `(14,15)`
-Oxia Planum                 | `exols_exomars_landing_sites_ellipses_union` | `13`
-                            | `exols_exomars_landing_sites_ellipses_2018`  | `(16,17)`  
-Mawrth Vallis               | `exols_exomars_landing_sites_ellipses_union` | `4`
-                            | `exols_exomars_landing_sites_ellipses_2018`  | `(5,9)`
+|Name                        | table_name                                   | cartodb_id  |
+|:-------------------------- | :------------------------------------------- | :-----------|
+|Aram Dorsum                 | `exols_exomars_landing_sites_ellipses_union` | `1`         |
+|                            | `exols_exomars_landing_sites_ellipses_2018`  | `(1,6)`     |
+|Hypanis Vallis              | `exols_exomars_landing_sites_ellipses_union` | `12`        |
+|                            | `exols_exomars_landing_sites_ellipses_2018`  | `(14,15)`   |
+|Oxia Planum                 | `exols_exomars_landing_sites_ellipses_union` | `13`        |
+|                            | `exols_exomars_landing_sites_ellipses_2018`  | `(16,17)`   |  
+|Mawrth Vallis               | `exols_exomars_landing_sites_ellipses_union` | `4`         |
+|                            | `exols_exomars_landing_sites_ellipses_2018`  | `(5,9)`     |
 
 SQL API call example:  
 `https://whereonmars.cartodb.com:443/api/v2/sql?q=select * from public.exols_exomars_landing_sites_ellipses_2018 where id in (1,6)`

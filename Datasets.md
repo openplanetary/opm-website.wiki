@@ -24,7 +24,7 @@ Previous Mars Landing Sites | `mars_landing_sites`                | *
 Name                        | table_name                                   | cartodb_id
 :-------------------------- | :------------------------------------------- | :-----------
 Aram Dorsum                 | `exols_exomars_landing_sites_ellipses_union` | `1`
-c                           | `exols_exomars_landing_sites_ellipses_2018`  | `(1,6)`
+                            | `exols_exomars_landing_sites_ellipses_2018`  | `(1,6)`
 Hypanis Vallis              | `exols_exomars_landing_sites_ellipses_union` | `12`
                             | `exols_exomars_landing_sites_ellipses_2018`  | `(14,15)`
 Oxia Planum                 | `exols_exomars_landing_sites_ellipses_union` | `13`

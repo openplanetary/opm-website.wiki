@@ -1,0 +1,91 @@
+## Introduction
+
+Several new Mars basemaps have been created for the "Where On Mars?" project. 
+ 
+They are available to anyone for use in CartoDB Editor, or your mapping applications using Leaflet or OpenLayers. See [Changing your basemap](http://docs.cartodb.com/cartodb-editor/maps/#changing-your-basemap) in CartoDB Editor (note that the TMS option must be ticked off for our basemaps). 
+
+All basemaps follow the same URL structure:  
+`http://s3-eu-west-1.amazonaws.com/whereonmars.cartodb.net/{basemap_id}/{z}/{x}/{y}.png`
+
+where `basemap_id` for each basemap is listed below.
+
+You can [explore the basemaps](http://whereonmars.co/basemaps) with this Leaflet example (use the layer selector top right).
+
+## Global Basemaps
+
+These basemaps are suited for use in CartoDB Editor.  
+They are all in Web Mercator projection and covering the entire surface of Mars.
+
+#### Shaded Grayscale MOLA Elevation
+
+Basemap ID: **`mola-gray`**  
+Attribution: NASA/MOLA  
+Source: http://pds-geosciences.wustl.edu/missions/mgs/megdr.html 
+
+![mola-gray](http://s3-eu-west-1.amazonaws.com/whereonmars.cartodb.net/mola-gray/0/0/0.png)
+![mola-gray](http://s3-eu-west-1.amazonaws.com/whereonmars.cartodb.net/mola-gray/3/2/3.png)
+
+#### Shaded Colour MOLA Elevation
+
+Basemap ID: **`mola-color`**  
+Attribution: NASA/MOLA  
+Source: http://pds-geosciences.wustl.edu/missions/mgs/megdr.html
+
+![mola-color](http://s3-eu-west-1.amazonaws.com/whereonmars.cartodb.net/mola-color/0/0/0.png)
+![mola-color](http://s3-eu-west-1.amazonaws.com/whereonmars.cartodb.net/mola-color/3/2/3.png)
+
+#### Colour MOLA Elevation
+
+Basemap ID: **`mola_color-noshade_global`**  
+Attribution: NASA/MOLA  
+Source: http://pds-geosciences.wustl.edu/missions/mgs/megdr.html
+
+![mola_color-noshade_global](http://s3-eu-west-1.amazonaws.com/whereonmars.cartodb.net/mola_color-noshade_global/0/0/0.png)
+![mola_color-noshade_global](http://s3-eu-west-1.amazonaws.com/whereonmars.cartodb.net/mola_color-noshade_global/3/2/3.png)
+
+#### Global Viking MDIM2.1 Colorized Mosaic
+
+Basemap ID: **`viking_mdim21_global`**  
+Attribution: NASA/Viking/USGS  
+Source: http://astrogeology.usgs.gov/search/details/Mars/Viking/MDIM21/Mars_Viking_MDIM21_ClrMosaic_global_232m/cub
+
+![viking_mdim21_global](http://s3-eu-west-1.amazonaws.com/whereonmars.cartodb.net/viking_mdim21_global/0/0/0.png)
+![viking_mdim21_global](http://s3-eu-west-1.amazonaws.com/whereonmars.cartodb.net/viking_mdim21_global/3/2/3.png)
+
+#### Shaded Mars Surface Texture
+
+Basemap ID: **`celestia_mars-shaded-16k_global`**  
+Attribution: Celestia/praesepe  
+Source: http://celestiamotherlode.net/creators/praesepe/MarsV3-Shaded-16K.zip
+
+![celestia_mars-shaded-16k_global](http://s3-eu-west-1.amazonaws.com/whereonmars.cartodb.net/celestia_mars-shaded-16k_global/0/0/0.png)
+![celestia_mars-shaded-16k_global](http://s3-eu-west-1.amazonaws.com/whereonmars.cartodb.net/celestia_mars-shaded-16k_global/3/2/3.png)
+
+## Regional basemaps
+
+These basemaps are currently NOT suited for use in CartoDB Editor.  
+They are all in Web Mercator projection and covering a fraction of the surface of Mars.
+
+#### Regional HRSC Mosaics
+
+Basemap ID:
+
+    hrsc_mosaic_aram-dorsum
+    hrsc_mosaic_hypanis-vallis
+    hrsc_mosaic_mawrth-vallis
+    hrsc_mosaic_oxia-planum
+
+Attribution: ESA/HRSC/DLR  
+Source: Ernst Hauber (DLR)
+
+#### Regional HIRISE Mosaics
+
+Basemap ID:
+
+    hirise_mosaic_aram-dorsum
+    hirise_mosaic_hypanis-vallis
+    hirise_mosaic_mawrth-vallis
+    hirise_mosaic_oxia-planum
+
+Attribution: NASA/HIRISE  
+Source: http://www.uahirise.org/anazitisi.php

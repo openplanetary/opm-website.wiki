@@ -1,6 +1,6 @@
 ## Introduction
 
-Below is the list of CartoDB datasets used for the WhereOnMars Map UI.
+Below is the list of CartoDB datasets used for the ["Where On Mars"](http://http://openplanetarymap.org/exolss) interactive map.
 
 * You can view and import each of dataset, to create your own map, from this URL:  
 `https://whereonmars.cartodb.com/tables/{table_name}/public`

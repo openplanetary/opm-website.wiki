@@ -1,3 +1,5 @@
+![](https://github.com/openplanetary/opm/blob/gh-pages/docs/opm-mars-basemap-v0.1_snapshot-01.png)
+
 ## How to use it
 
 Basemap URLs

@@ -1,12 +1,13 @@
 _Let's get started!_
 
-We just released a first draft version of our vector-based basemap of Mars and we would like you to use it.
+We just released [OPM Mars Basemap v0.1](https://github.com/openplanetary/opm/wiki/OPM-Mars-Basemap-v0.1), a first draft version of our vector-based basemap of Mars and we would like you to use it.
 Using CARTO Builder along with our set of basemaps and open repository of geospatial datasets, you can quickly create and share Martian maps like this quick ['Marshup Map'](https://openplanetary.carto.com/u/nmanaud/builder/de6d71d1-e9fb-4400-ab84-e337dc35b2f1/embed).
 
-If you're more of the hacker type, you can have fun too. See the example of our simple [basemaps viewer](http://openplanetarymap.org/basemaps).
+![](https://github.com/openplanetary/opm/blob/gh-pages/docs/opm-marshup-map.png)
 
-But let's focus on creating Martian maps using CARTO Builder.
-Here are the basic steps:
+If you're more of the hacker type, you can have fun too. See the example of our simple [basemaps viewer](http://openplanetarymap.org/basemaps). But let's focus on creating Martian maps using CARTO Builder.
+
+**Here are the basic steps:**
 
 1. First, download a couple of datasets from the available OPM Data Sets on CARTO. For example: [mars_landing_sites](https://openplanetary.carto.com/u/nmanaud/tables/mars_landing_sites/public)
 2. Create your [CARTO](https://carto.com/) account

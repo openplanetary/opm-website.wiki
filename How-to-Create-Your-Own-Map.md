@@ -22,6 +22,8 @@ If you're more of the hacker type, you can have fun too. See the example of our 
 
 If you share the maps you created with OPM basemaps and datasets, let us know know, use the _#OpenPlanetaryMap_ hashtag on social networks. 
 
+Please raise any [issues](https://github.com/openplanetary/opm/issues) (suggestions, feedback, ideas...) related to the design and/or usability of the OPM Mars Basemap v0.1.
+
 Resources:
 - [OPM Data Sets](https://github.com/openplanetary/opm/wiki/OPM-Data-Sets)
 - CARTO's guide on [inserting external basemaps](https://carto.com/learn/guides/styling/inserting-external-basemaps)

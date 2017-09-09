@@ -22,8 +22,8 @@ Here are the basic steps:
 If you share the maps you created with OPM basemaps and datasets, let us know know, use the _#OpenPlanetaryMap_ hashtag on social networks. 
 
 Resources:
-- CARTO's guide on [inserting external basemaps](https://carto.com/learn/guides/styling/inserting-external-basemaps)
 - [OPM Data Sets](https://github.com/openplanetary/opm/wiki/OPM-Data-Sets)
+- CARTO's guide on [inserting external basemaps](https://carto.com/learn/guides/styling/inserting-external-basemaps)
 - [OPM Basemaps](https://github.com/openplanetary/opm/wiki/OPM-Basemaps)
 
 

@@ -10,6 +10,8 @@ With labels:
 No labels:
 `https://cartocdn-ashbu_a.global.ssl.fastly.net/nmanaud/api/v1/map/named/opm-mars-basemap/0,1,2,3,4/{z}/{x}/{y}.png`
 
+[How to Create Your Own Map](https://github.com/openplanetary/opm/wiki/How-to-Create-Your-Own-Map)
+
 ## How it was made
 
 

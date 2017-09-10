@@ -1,1 +1,0 @@
-[OpenPlanetaryMap](http://openplanetarymap.org)

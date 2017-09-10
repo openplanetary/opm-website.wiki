@@ -5,8 +5,10 @@ The purpose of this wiki is for the OPM team and contributors to capture and doc
 
 ### OPM Platform Overview
 
-[OPM Basemaps](https://github.com/openplanetary/opm/wiki/OPM-Basemaps)
-[OPM Data Sets Repository](https://github.com/openplanetary/opm/wiki/OPM-Data-Sets-Repository)
-[OPM Web App](https://github.com/openplanetary/opm/wiki/OPM-Web-App)
+Main components of the platform:
+
+- [OPM Basemaps](https://github.com/openplanetary/opm/wiki/OPM-Basemaps)
+- [OPM Data Sets Repository](https://github.com/openplanetary/opm/wiki/OPM-Data-Sets-Repository)
+- [OPM Web App](https://github.com/openplanetary/opm/wiki/OPM-Web-App)
 
 ![](https://github.com/openplanetary/opm/blob/gh-pages/docs/opm-platform-concept.png)

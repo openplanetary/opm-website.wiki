@@ -1,6 +1,6 @@
 ## Welcome to the OpenPlanetaryMap (OPM) wiki
 
-The purpose of this wiki is for the OPM team and contributors to capture and document the ongoing work and resources for the project. As a potential user of OPM, we can also find resources here, like for example [How to Create Your Own Map](https://github.com/openplanetary/opm/wiki/How-to-Create-Your-Own-Map). For more info about the project, read this [README](https://github.com/openplanetary/opm/blob/master/README.md) file.
+The purpose of this wiki is for the OPM team and contributors to capture and document the ongoing work and resources for the project. As potential user of OPM, you can also find resources here, like for example [How to Create Your Own Map](https://github.com/openplanetary/opm/wiki/How-to-Create-Your-Own-Map). For more info about the project, read this [README](https://github.com/openplanetary/opm/blob/master/README.md) file.
 
 ### OPM Platform Overview
 

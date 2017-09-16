@@ -1,24 +1,20 @@
-[OPM Mars Basemap v0.1](https://github.com/openplanetary/opm/wiki/OPM-Mars-Basemap-v0.1)
-
-_Under construction..._
-
-## Introduction
-
 Several new Mars basemaps were been created for the ["Where On Mars?"](https://github.com/openplanetary/opm/tree/gh-pages/exolss) project. 
  
-They are available to anyone for use in CartoDB Editor, or your mapping applications using Leaflet or OpenLayers. See [Changing your basemap](http://docs.cartodb.com/cartodb-editor/maps/#changing-your-basemap) in CartoDB Editor (note that the TMS option must be ticked off for our basemaps). 
+They are available to anyone for use in CartoDB Builder, or your mapping applications using Leaflet or OpenLayers. See [How to Create Your Own Map](https://github.com/openplanetary/opm/wiki/How-to-Create-Your-Own-Map) using CARTO. 
 
-All basemaps follow the same URL structure:  
-`http://s3-eu-west-1.amazonaws.com/whereonmars.cartodb.net/{basemap_id}/{z}/{x}/{y}.png`
+You can [explore the basemaps](http://http://openplanetarymap.org/basemaps) with this Leaflet example (use the layer selector top right).
 
-where `basemap_id` for each basemap is listed below.
+## Global Mars Basemaps
 
-You can [explore the basemaps](http://whereonmars.co/basemaps) with this Leaflet example (use the layer selector top right).
-
-## Global Basemaps
-
-These basemaps are suited for use in CartoDB Editor.  
+These basemaps are suited for use in CartoDB Builder.  
 They are all in Web Mercator projection and covering the entire surface of Mars.
+
+#### OPM Mars Basemap v0.1 (vector-based)
+
+![OPM Mars Basemap v0.1](https://cartocdn-ashbu.global.ssl.fastly.net/nmanaud/api/v1/map/named/opm-mars-basemap-v0-1/all/0/0/0.png)
+![OPM Mars Basemap v0.1](https://cartocdn-ashbu.global.ssl.fastly.net/nmanaud/api/v1/map/named/opm-mars-basemap-v0-1/all/3/2/3.png)
+
+[OPM Mars Basemap v0.1](https://github.com/openplanetary/opm/wiki/OPM-Mars-Basemap-v0.1)
 
 #### Shaded Grayscale MOLA Elevation
 

@@ -13,7 +13,7 @@ They are all in Web Mercator projection and covering the entire surface of Mars.
 
 #### With labels
 URL: **`https://cartocdn-ashbu.global.ssl.fastly.net/nmanaud/api/v1/map/named/opm-mars-basemap-v0-1/all/{z}/{x}/{y}.png`**  
-Attribution: OpenPlaneraryMap
+Attribution: OpenPlaneraryMap  
 Source: see [OPM Mars Basemap v0.1](https://github.com/openplanetary/opm/wiki/OPM-Mars-Basemap-v0.1)
 
 ![OPM Mars Basemap v0.1](https://cartocdn-ashbu.global.ssl.fastly.net/nmanaud/api/v1/map/named/opm-mars-basemap-v0-1/all/0/0/0.png)
@@ -22,7 +22,7 @@ Source: see [OPM Mars Basemap v0.1](https://github.com/openplanetary/opm/wiki/OP
 #### No labels
 
 URL: **`https://cartocdn-ashbu.global.ssl.fastly.net/nmanaud/api/v1/map/named/opm-mars-basemap-v0-1/0,1,2,3,4/{z}/{x}/{y}.png`**  
-Attribution: OpenPlaneraryMap
+Attribution: OpenPlaneraryMap  
 Source: see [OPM Mars Basemap v0.1](https://github.com/openplanetary/opm/wiki/OPM-Mars-Basemap-v0.1)
 
 ![OPM Mars Basemap v0.1](https://cartocdn-ashbu.global.ssl.fastly.net/nmanaud/api/v1/map/named/opm-mars-basemap-v0-1/0,1,2,3,4/0/0/0.png)
@@ -31,7 +31,7 @@ Source: see [OPM Mars Basemap v0.1](https://github.com/openplanetary/opm/wiki/OP
 #### Labels only
 
 URL: **`https://cartocdn-ashbu.global.ssl.fastly.net/nmanaud/api/v1/map/named/opm-mars-basemap-v0-1/5/{z}/{x}/{y}.png`**  
-Attribution: OpenPlaneraryMap
+Attribution: OpenPlaneraryMap  
 Source: see [OPM Mars Basemap v0.1](https://github.com/openplanetary/opm/wiki/OPM-Mars-Basemap-v0.1)
 
 ![OPM Mars Basemap v0.1](https://cartocdn-ashbu.global.ssl.fastly.net/nmanaud/api/v1/map/named/opm-mars-basemap-v0-1/0,5/0/0/0.png)
@@ -70,6 +70,17 @@ Source: http://pds-geosciences.wustl.edu/missions/mgs/megdr.html
 
 _TMS option required_
 
+### Hillshade Mars Map
+
+Basemap ID: **`https://s3.us-east-2.amazonaws.com/opmmarstiles/hillshade-tiles/{z}/{x}/{y}.png`**  
+Attribution: NASA/MOLA  
+Source: http://pds-geosciences.wustl.edu/missions/mgs/megdr.html
+
+![celestia_mars-shaded-16k_global](https://s3.us-east-2.amazonaws.com/opmmarstiles/hillshade-tiles/0/0/0.png)
+![celestia_mars-shaded-16k_global](https://s3.us-east-2.amazonaws.com/opmmarstiles/hillshade-tiles/3/2/3.png)
+
+_TMS option required_
+
 ### Global Viking MDIM2.1 Colorized Mosaic
 
 Basemap ID: **`http://s3-eu-west-1.amazonaws.com/whereonmars.cartodb.net/viking_mdim21_global/{z}/{x}/{y}.png`**  
@@ -89,17 +100,6 @@ Source: http://celestiamotherlode.net/creators/praesepe/MarsV3-Shaded-16K.zip
 
 ![celestia_mars-shaded-16k_global](http://s3-eu-west-1.amazonaws.com/whereonmars.cartodb.net/celestia_mars-shaded-16k_global/0/0/0.png)
 ![celestia_mars-shaded-16k_global](http://s3-eu-west-1.amazonaws.com/whereonmars.cartodb.net/celestia_mars-shaded-16k_global/3/2/3.png)
-
-_TMS option required_
-
-#### Hillshade Mars Map
-
-Basemap ID: **`https://s3.us-east-2.amazonaws.com/opmmarstiles/hillshade-tiles/{z}/{x}/{y}.png`**  
-Attribution: NASA/MOLA  
-Source: http://pds-geosciences.wustl.edu/missions/mgs/megdr.html
-
-![celestia_mars-shaded-16k_global](https://s3.us-east-2.amazonaws.com/opmmarstiles/hillshade-tiles/0/0/0.png)
-![celestia_mars-shaded-16k_global](https://s3.us-east-2.amazonaws.com/opmmarstiles/hillshade-tiles/3/2/3.png)
 
 _TMS option required_
 

@@ -11,14 +11,16 @@ They are all in Web Mercator projection and covering the entire surface of Mars.
 
 #### OPM Mars Basemap v0.1 (vector-based)
 
+URL: **`https://cartocdn-ashbu.global.ssl.fastly.net/nmanaud/api/v1/map/named/opm-mars-basemap-v0-1/all/{z}/{x}/{y}.png`**  
+Attribution: OpenPlaneraryMap
+Source: see [OPM Mars Basemap v0.1](https://github.com/openplanetary/opm/wiki/OPM-Mars-Basemap-v0.1)
+
 ![OPM Mars Basemap v0.1](https://cartocdn-ashbu.global.ssl.fastly.net/nmanaud/api/v1/map/named/opm-mars-basemap-v0-1/all/0/0/0.png)
 ![OPM Mars Basemap v0.1](https://cartocdn-ashbu.global.ssl.fastly.net/nmanaud/api/v1/map/named/opm-mars-basemap-v0-1/all/3/2/3.png)
 
-[OPM Mars Basemap v0.1](https://github.com/openplanetary/opm/wiki/OPM-Mars-Basemap-v0.1)
-
 #### Shaded Grayscale MOLA Elevation
 
-Basemap ID: **`mola-gray`**  
+URL: **`mola-gray`**  
 Attribution: NASA/MOLA  
 Source: http://pds-geosciences.wustl.edu/missions/mgs/megdr.html 
 
@@ -63,7 +65,7 @@ Source: http://celestiamotherlode.net/creators/praesepe/MarsV3-Shaded-16K.zip
 
 ## Regional basemaps
 
-These basemaps are currently NOT suited for use in CartoDB Editor.  
+These basemaps are currently NOT suited for use in CartoDB Builder.  
 They are all in Web Mercator projection and covering a fraction of the surface of Mars.
 
 #### Regional HRSC Mosaics

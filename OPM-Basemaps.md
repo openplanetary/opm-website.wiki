@@ -9,8 +9,9 @@ You can [explore the basemaps](http://openplanetarymap.org/basemaps) with this L
 These basemaps are suited for use in CartoDB Builder.  
 They are all in Web Mercator projection and covering the entire surface of Mars.
 
-### OPM Mars Basemap v0.1 (with labels)
+### OPM Mars Basemap v0.1
 
+#### With labels
 URL: **`https://cartocdn-ashbu.global.ssl.fastly.net/nmanaud/api/v1/map/named/opm-mars-basemap-v0-1/all/{z}/{x}/{y}.png`**  
 Attribution: OpenPlaneraryMap
 Source: see [OPM Mars Basemap v0.1](https://github.com/openplanetary/opm/wiki/OPM-Mars-Basemap-v0.1)
@@ -18,7 +19,7 @@ Source: see [OPM Mars Basemap v0.1](https://github.com/openplanetary/opm/wiki/OP
 ![OPM Mars Basemap v0.1](https://cartocdn-ashbu.global.ssl.fastly.net/nmanaud/api/v1/map/named/opm-mars-basemap-v0-1/all/0/0/0.png)
 ![OPM Mars Basemap v0.1](https://cartocdn-ashbu.global.ssl.fastly.net/nmanaud/api/v1/map/named/opm-mars-basemap-v0-1/all/3/2/3.png)
 
-### OPM Mars Basemap v0.1 (no labels)
+#### No labels
 
 URL: **`https://cartocdn-ashbu.global.ssl.fastly.net/nmanaud/api/v1/map/named/opm-mars-basemap-v0-1/0,1,2,3,4/{z}/{x}/{y}.png`**  
 Attribution: OpenPlaneraryMap
@@ -27,7 +28,7 @@ Source: see [OPM Mars Basemap v0.1](https://github.com/openplanetary/opm/wiki/OP
 ![OPM Mars Basemap v0.1](https://cartocdn-ashbu.global.ssl.fastly.net/nmanaud/api/v1/map/named/opm-mars-basemap-v0-1/0,1,2,3,4/0/0/0.png)
 ![OPM Mars Basemap v0.1](https://cartocdn-ashbu.global.ssl.fastly.net/nmanaud/api/v1/map/named/opm-mars-basemap-v0-1/0,1,2,3,4/3/2/3.png)
 
-### OPM Mars Basemap v0.1 (labels only)
+### Labels only
 
 URL: **`https://cartocdn-ashbu.global.ssl.fastly.net/nmanaud/api/v1/map/named/opm-mars-basemap-v0-1/5/{z}/{x}/{y}.png`**  
 Attribution: OpenPlaneraryMap
@@ -36,7 +37,7 @@ Source: see [OPM Mars Basemap v0.1](https://github.com/openplanetary/opm/wiki/OP
 ![OPM Mars Basemap v0.1](https://cartocdn-ashbu.global.ssl.fastly.net/nmanaud/api/v1/map/named/opm-mars-basemap-v0-1/0,5/0/0/0.png)
 ![OPM Mars Basemap v0.1](https://cartocdn-ashbu.global.ssl.fastly.net/nmanaud/api/v1/map/named/opm-mars-basemap-v0-1/0,5/3/2/3.png)
 
-#### Shaded Grayscale MOLA Elevation
+### Shaded Grayscale MOLA Elevation
 
 URL: **`http://s3-eu-west-1.amazonaws.com/whereonmars.cartodb.net/mola-gray/{z}/{x}/{y}.png`**  
 Attribution: NASA/MOLA  
@@ -47,7 +48,7 @@ Source: http://pds-geosciences.wustl.edu/missions/mgs/megdr.html
 
 _TMS option required_
 
-#### Shaded Colour MOLA Elevation
+### Shaded Colour MOLA Elevation
 
 Basemap ID: **`http://s3-eu-west-1.amazonaws.com/whereonmars.cartodb.net/mola-color/{z}/{x}/{y}.png`**  
 Attribution: NASA/MOLA  
@@ -58,7 +59,7 @@ Source: http://pds-geosciences.wustl.edu/missions/mgs/megdr.html
 
 _TMS option required_
 
-#### Colour MOLA Elevation
+### Colour MOLA Elevation
 
 Basemap ID: **`http://s3-eu-west-1.amazonaws.com/whereonmars.cartodb.net/mola_color-noshade_global/{z}/{x}/{y}.png`**  
 Attribution: NASA/MOLA  
@@ -69,7 +70,7 @@ Source: http://pds-geosciences.wustl.edu/missions/mgs/megdr.html
 
 _TMS option required_
 
-#### Global Viking MDIM2.1 Colorized Mosaic
+### Global Viking MDIM2.1 Colorized Mosaic
 
 Basemap ID: **`http://s3-eu-west-1.amazonaws.com/whereonmars.cartodb.net/viking_mdim21_global/{z}/{x}/{y}.png`**  
 Attribution: NASA/Viking/USGS  
@@ -80,7 +81,7 @@ Source: http://astrogeology.usgs.gov/search/details/Mars/Viking/MDIM21/Mars_Viki
 
 _TMS option required_
 
-#### Shaded Mars Surface Texture
+### Shaded Mars Surface Texture
 
 Basemap ID: **`http://s3-eu-west-1.amazonaws.com/whereonmars.cartodb.net/celestia_mars-shaded-16k_global/{z}/{x}/{y}.png`**  
 Attribution: Celestia/praesepe  
@@ -91,7 +92,7 @@ Source: http://celestiamotherlode.net/creators/praesepe/MarsV3-Shaded-16K.zip
 
 _TMS option required_
 
-#### Shaded Mars Surface Texture
+#### Hillshade Mars Map
 
 Basemap ID: **`https://s3.us-east-2.amazonaws.com/opmmarstiles/hillshade-tiles/{z}/{x}/{y}.png`**  
 Attribution: NASA/MOLA  

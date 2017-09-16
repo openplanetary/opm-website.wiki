@@ -9,7 +9,7 @@ You can [explore the basemaps](http://openplanetarymap.org/basemaps) with this L
 These basemaps are suited for use in CartoDB Builder.  
 They are all in Web Mercator projection and covering the entire surface of Mars.
 
-### OPM Mars Basemap v0.1
+### OPM Mars Basemap v0.1 (vector-based)
 
 #### With labels
 URL: **`https://cartocdn-ashbu.global.ssl.fastly.net/nmanaud/api/v1/map/named/opm-mars-basemap-v0-1/all/{z}/{x}/{y}.png`**  
@@ -28,7 +28,7 @@ Source: see [OPM Mars Basemap v0.1](https://github.com/openplanetary/opm/wiki/OP
 ![OPM Mars Basemap v0.1](https://cartocdn-ashbu.global.ssl.fastly.net/nmanaud/api/v1/map/named/opm-mars-basemap-v0-1/0,1,2,3,4/0/0/0.png)
 ![OPM Mars Basemap v0.1](https://cartocdn-ashbu.global.ssl.fastly.net/nmanaud/api/v1/map/named/opm-mars-basemap-v0-1/0,1,2,3,4/3/2/3.png)
 
-### Labels only
+#### Labels only
 
 URL: **`https://cartocdn-ashbu.global.ssl.fastly.net/nmanaud/api/v1/map/named/opm-mars-basemap-v0-1/5/{z}/{x}/{y}.png`**  
 Attribution: OpenPlaneraryMap

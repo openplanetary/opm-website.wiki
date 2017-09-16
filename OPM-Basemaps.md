@@ -2,7 +2,7 @@ Several new Mars basemaps were been created for the ["Where On Mars?"](https://g
  
 They are available to anyone for use in CartoDB Builder, or your mapping applications using Leaflet or OpenLayers. See [How to Create Your Own Map](https://github.com/openplanetary/opm/wiki/How-to-Create-Your-Own-Map) using CARTO. 
 
-You can [explore the basemaps](http://http://openplanetarymap.org/basemaps) with this Leaflet example (use the layer selector top right).
+You can [explore the basemaps](http://openplanetarymap.org/basemaps) with this Leaflet example (use the layer selector top right).
 
 ## Global Mars Basemaps
 

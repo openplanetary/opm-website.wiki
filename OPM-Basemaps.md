@@ -4,7 +4,7 @@ _Under construction..._
 
 ## Introduction
 
-Several new Mars basemaps have been created for the "Where On Mars?" project. 
+Several new Mars basemaps were been created for the ["Where On Mars?"](https://github.com/openplanetary/opm/tree/gh-pages/exolss) project. 
  
 They are available to anyone for use in CartoDB Editor, or your mapping applications using Leaflet or OpenLayers. See [Changing your basemap](http://docs.cartodb.com/cartodb-editor/maps/#changing-your-basemap) in CartoDB Editor (note that the TMS option must be ticked off for our basemaps). 
 

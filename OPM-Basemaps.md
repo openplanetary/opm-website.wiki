@@ -1,4 +1,4 @@
-Several new Mars basemaps were been created for the ["Where On Mars?"](https://github.com/openplanetary/opm/tree/gh-pages/exolss) project. 
+Several Mars basemaps were been created for the ["Where On Mars?"](https://github.com/openplanetary/opm/tree/gh-pages/exolss) project. We are also developing new vector-based basemaps using geospatial datasets stored and managed using CARTO (topography, nomenclature, etc...).
  
 They are available to anyone for use in CartoDB Builder, or your mapping applications using Leaflet or OpenLayers. See [How to Create Your Own Map](https://github.com/openplanetary/opm/wiki/How-to-Create-Your-Own-Map) using CARTO. 
 

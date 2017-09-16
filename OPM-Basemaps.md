@@ -9,7 +9,7 @@ You can [explore the basemaps](http://openplanetarymap.org/basemaps) with this L
 These basemaps are suited for use in CartoDB Builder.  
 They are all in Web Mercator projection and covering the entire surface of Mars.
 
-#### OPM Mars Basemap v0.1 (with labels)
+### OPM Mars Basemap v0.1 (with labels)
 
 URL: **`https://cartocdn-ashbu.global.ssl.fastly.net/nmanaud/api/v1/map/named/opm-mars-basemap-v0-1/all/{z}/{x}/{y}.png`**  
 Attribution: OpenPlaneraryMap
@@ -18,7 +18,7 @@ Source: see [OPM Mars Basemap v0.1](https://github.com/openplanetary/opm/wiki/OP
 ![OPM Mars Basemap v0.1](https://cartocdn-ashbu.global.ssl.fastly.net/nmanaud/api/v1/map/named/opm-mars-basemap-v0-1/all/0/0/0.png)
 ![OPM Mars Basemap v0.1](https://cartocdn-ashbu.global.ssl.fastly.net/nmanaud/api/v1/map/named/opm-mars-basemap-v0-1/all/3/2/3.png)
 
-#### OPM Mars Basemap v0.1 (no labels)
+### OPM Mars Basemap v0.1 (no labels)
 
 URL: **`https://cartocdn-ashbu.global.ssl.fastly.net/nmanaud/api/v1/map/named/opm-mars-basemap-v0-1/0,1,2,3,4/{z}/{x}/{y}.png`**  
 Attribution: OpenPlaneraryMap
@@ -27,7 +27,7 @@ Source: see [OPM Mars Basemap v0.1](https://github.com/openplanetary/opm/wiki/OP
 ![OPM Mars Basemap v0.1](https://cartocdn-ashbu.global.ssl.fastly.net/nmanaud/api/v1/map/named/opm-mars-basemap-v0-1/0,1,2,3,4/0/0/0.png)
 ![OPM Mars Basemap v0.1](https://cartocdn-ashbu.global.ssl.fastly.net/nmanaud/api/v1/map/named/opm-mars-basemap-v0-1/0,1,2,3,4/3/2/3.png)
 
-#### OPM Mars Basemap v0.1 (labels only)
+### OPM Mars Basemap v0.1 (labels only)
 
 URL: **`https://cartocdn-ashbu.global.ssl.fastly.net/nmanaud/api/v1/map/named/opm-mars-basemap-v0-1/5/{z}/{x}/{y}.png`**  
 Attribution: OpenPlaneraryMap
@@ -88,6 +88,19 @@ Source: http://celestiamotherlode.net/creators/praesepe/MarsV3-Shaded-16K.zip
 
 ![celestia_mars-shaded-16k_global](http://s3-eu-west-1.amazonaws.com/whereonmars.cartodb.net/celestia_mars-shaded-16k_global/0/0/0.png)
 ![celestia_mars-shaded-16k_global](http://s3-eu-west-1.amazonaws.com/whereonmars.cartodb.net/celestia_mars-shaded-16k_global/3/2/3.png)
+
+_TMS option required_
+
+#### Shaded Mars Surface Texture
+
+Basemap ID: **`https://s3.us-east-2.amazonaws.com/opmmarstiles/hillshade-tiles/{z}/{x}/{y}.png`**  
+Attribution: NASA/MOLA  
+Source: http://pds-geosciences.wustl.edu/missions/mgs/megdr.html
+
+![celestia_mars-shaded-16k_global](https://s3.us-east-2.amazonaws.com/opmmarstiles/hillshade-tiles/0/0/0.png)
+![celestia_mars-shaded-16k_global](https://s3.us-east-2.amazonaws.com/opmmarstiles/hillshade-tiles/3/2/3.png)
+
+_TMS option required_
 
 ## Regional basemaps
 

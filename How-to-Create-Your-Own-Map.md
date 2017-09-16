@@ -9,13 +9,13 @@ If you're more of the hacker type, you can have fun too. See the example of our 
 
 **Here are the basic steps:**
 
-1. First, download a couple of datasets from the available OPM Data Sets. For example: [mars_landing_sites](https://openplanetary.carto.com/u/nmanaud/tables/mars_landing_sites/public)
+1. First, download a couple of datasets from the available OPM Data Sets. For example: [opm_mars_landing_sites](https://openplanetary.carto.com/u/nmanaud/tables/opm_mars_landing_sites/public)
 2. Create your [CARTO](https://carto.com/) account
 3. Create new map
 4. Connect dataset (use the data file(s) you downloaded earlier)
 5. Change basemap to _OPM Mars Basemap v0.1_. When asked for the URL source for your custom basemap, insert this link:
 
-`https://cartocdn-ashbu_a.global.ssl.fastly.net/nmanaud/api/v1/map/named/opm-mars-basemap/all/{z}/{x}/{y}.png`
+`https://cartocdn-ashbu.global.ssl.fastly.net/nmanaud/api/v1/map/named/opm-mars-basemap-v0-1/all/{z}/{x}/{y}.png`
 
 6. Try styling your layer(s)
 7. Publish your map and get a link to share 

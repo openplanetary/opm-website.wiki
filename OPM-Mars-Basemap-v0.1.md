@@ -20,12 +20,11 @@ Labels only:
 Built in CARTO Builder using [OPM Datasets](https://github.com/openplanetary/opm/wiki/OPM-Data-Sets-Repository), see [Mars Basemap v0.1](
 https://openplanetary.carto.com/u/nmanaud/builder/af8e2302-20a5-45f0-b182-b5d58659d8c1/embed) Map.
 
-Using the CARTO Map API:
-https://github.com/openplanetary/opm/blob/gh-pages/basemaps/carto/opm-mars-basemap-v0.1.json
+Using the [CARTO Map API](https://carto.com/docs/carto-engine/maps-api/). Check out our [Map Config](https://github.com/openplanetary/opm/blob/gh-pages/basemaps/carto/opm-mars-basemap-v0.1.json) file.
 
 ### Layers
 
-|Layer ID |Name                        | CARTO Dataset                                   | Style     |
+|Layer    |Name                        | CARTO Dataset                                   | Style     |
 |:------- |:-------------------------- | :---------------------------------------- | :-----------|
 | 5       |Nomenclature                | `opm_mars_nomenclature_polygons`             | [CartoCSS](https://github.com/openplanetary/opm/blob/gh-pages/basemaps/carto/opm_mars_nomenclature_polygons.cartocss) |
 | 4       |Contour Lines               | `opm_mars_contours_200m_lines`               | [CartoCSS](https://github.com/openplanetary/opm/blob/gh-pages/basemaps/carto/opm_mars_contours_200m_lines.cartocss) |

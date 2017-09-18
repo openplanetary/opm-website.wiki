@@ -17,7 +17,19 @@ Labels only:
 
 ## How it was made
 
-TBW
+### Layers
+
+https://openplanetary.carto.com/u/nmanaud/dataset/opm_mars_nomenclature_polygons
+
+|Name                        | Dataset                                   | styling     |
+|:-------------------------- | :------------------------------------------- | :-----------|
+|Nomenclature                | `opm_mars_nomenclature_polygons`             |         |
+|Contour Lines               | `opm_mars_contours_200m_lines`               |          |
+|Albedo                      | `opm_mars_albedo_tes_7classes`               |          |
+|Color-coded Topography      | `opm_mars_contours_200m_polygons`            |          |
+
+
+
 
 ## Why we made it
 

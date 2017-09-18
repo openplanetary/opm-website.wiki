@@ -4,6 +4,8 @@
 
 ### Basemap URLs
 
+#### Raster Tiles
+
 With labels:  
 `https://cartocdn-ashbu.global.ssl.fastly.net/nmanaud/api/v1/map/named/opm-mars-basemap-v0-1/all/{z}/{x}/{y}.png`
 
@@ -14,6 +16,11 @@ Labels only:
 `https://cartocdn-ashbu.global.ssl.fastly.net/nmanaud/api/v1/map/named/opm-mars-basemap-v0-1/5/{z}/{x}/{y}.png`
 
 [How to Create Your Own Map](https://github.com/openplanetary/opm/wiki/How-to-Create-Your-Own-Map)
+
+#### Vector Tiles
+
+Topography contours:  
+`https://cartocdn-ashbu.global.ssl.fastly.net/nmanaud/api/v1/map/named/opm-mars-basemap-v0-1/2/{z}/{x}/{y}.mvt`
 
 ## How it was made
 

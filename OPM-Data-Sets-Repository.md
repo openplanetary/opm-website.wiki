@@ -2,7 +2,7 @@ All OPM data sets are available from: https://openplanetary.carto.com/datasets
 
 # OPM Datasets
 
-Below is the list of the OPM CARTO datasets used for the creating of the [OPM Mars Basemap v0.1](https://github.com/openplanetary/opm/wiki/OPM-Mars-Basemap-v0.1).
+Below is the list of the OPM CARTO datasets used for the creation of the [OPM Mars Basemap v0.1](https://github.com/openplanetary/opm/wiki/OPM-Mars-Basemap-v0.1).
 
 * You can view and import each of dataset, to create your own map, from this URL:  
 `https://openplanetary.carto.com/u/nmanaud/tables/{table_name}/public`
@@ -14,15 +14,15 @@ Using the [CARTO SQL API](https://docs.carto.com/cartodb-platform/sql-api.html) 
 
 |Dataset                            | Description                                  | Source |
 |:--------------------------------- | :------------------------------------------- | :----- |
-|`opm_mars_nomenclature_polygons`   |              |
-|`opm_mars_contours_200m_lines`     |               |
-|`opm_mars_albedo_tes_7classes`     |                |
-|`opm_mars_contours_200m_polygons`  |             |
+|`opm_mars_nomenclature_polygons`   | IAU Mars Nomenclature (polygons)             | USGS   |
+|`opm_mars_albedo_tes_7classes`     | Mars TES Bolometric Albedo Global Map        | USGS   |
+|`opm_mars_contours_200m_lines`     | MOLA 128ppd Merge 64ppd Global Contours       | USGS  |
+|`opm_mars_contours_200m_polygons`  | MOLA 128ppd Merge 64ppd Global Closed Contours (polygons) | USGS |
 
 More data sets are available from: https://openplanetary.carto.com/datasets
 
 
-# "Where On Mars?" datasets
+## "Where On Mars?" datasets
 
 Below is the list of CARTO datasets used for the ["Where On Mars?"](http://http://openplanetarymap.org/exolss) interactive map. More about the visualisation [here](https://github.com/openplanetary/opm/tree/gh-pages/exolss). 
 
@@ -34,7 +34,7 @@ Below is the list of CARTO datasets used for the ["Where On Mars?"](http://http:
 
 Note: They are intended to migrate to the OPM Datasets repository.
 
-## Landing Sites and Context
+### Landing Sites and Context
 
 Name                        | table_name                          | cartodb_id
 :-------------------------- | :---------------------------------- | :-----------
@@ -42,7 +42,7 @@ ExoMars 2018 Landing Sites  | `exols_exomars_landing_sites_eight` | *
 Mars Nomenclature           | `exols_mars_nomenclature`           | *
 Previous Mars Landing Sites | `mars_landing_sites`                | *
 
-## Landing ellipses
+### Landing ellipses
 
 |Name                        | table_name                                   | cartodb_id  |
 |:-------------------------- | :------------------------------------------- | :-----------|
@@ -58,7 +58,7 @@ Previous Mars Landing Sites | `mars_landing_sites`                | *
 SQL API call example:  
 `https://whereonmars.cartodb.com:443/api/v2/sql?q=select * from public.exols_exomars_landing_sites_ellipses_2018 where id in (1,6)`
 
-## Landing Site Constraints
+### Landing Site Constraints
 
 Name                        | table_name                     | cartodb_id
 :-------------------------- | :------------------------------| :-----------

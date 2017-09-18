@@ -12,13 +12,14 @@ Below is the list of the OPM CARTO datasets used for the creating of the [OPM Ma
 
 Using the [CARTO SQL API](https://docs.carto.com/cartodb-platform/sql-api.html) you can perform any SQL query to either yours or other users tables.
 
-|Dataset                            | Description                                  |
-|:--------------------------------- | :------------------------------------------- |
+|Dataset                            | Description                                  | Source |
+|:--------------------------------- | :------------------------------------------- | :----- |
 |`opm_mars_nomenclature_polygons`   |              |
 |`opm_mars_contours_200m_lines`     |               |
 |`opm_mars_albedo_tes_7classes`     |                |
 |`opm_mars_contours_200m_polygons`  |             |
 
+More data sets are available from: https://openplanetary.carto.com/datasets
 
 
 # "Where On Mars?" datasets

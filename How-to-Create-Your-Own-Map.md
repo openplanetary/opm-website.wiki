@@ -9,7 +9,7 @@ If you're more of the hacker type, you can have fun too. See the example of our 
 
 **Here are the basic steps:**
 
-1. First, download a couple of datasets from the available OPM Data Sets. For example: [opm_mars_landing_sites](https://openplanetary.carto.com/u/nmanaud/tables/opm_mars_landing_sites/public)
+1. First, download a couple of datasets from the available [OPM Data Sets](https://github.com/openplanetary/opm/wiki/OPM-Data-Sets-Repository). For example: [opm_mars_landing_sites](https://openplanetary.carto.com/u/nmanaud/tables/opm_mars_landing_sites/public)
 2. Create your [CARTO](https://carto.com/) account
 3. Create new map
 4. Connect dataset (use the data file(s) you downloaded earlier)

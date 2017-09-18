@@ -1,11 +1,29 @@
 All OPM data sets are available from: https://openplanetary.carto.com/datasets
 
-_Under construction..._
+# OPM Datasets
+
+Below is the list of the OPM CARTO datasets used for the creating of the [OPM Mars Basemap v0.1](https://github.com/openplanetary/opm/wiki/OPM-Mars-Basemap-v0.1).
+
+* You can view and import each of dataset, to create your own map, from this URL:  
+`https://openplanetary.carto.com/u/nmanaud/tables/{table_name}/public`
+
+* You can make SQL API call following this general pattern:  
+`https://nmanaud.carto.com:443/api/v2/sql?q=select * from nmanaud.{table_name}`
+
+Using the [CARTO SQL API](https://docs.carto.com/cartodb-platform/sql-api.html) you can perform any SQL query to either yours or other users tables.
+
+|Dataset                            | Description                                  |
+|:--------------------------------- | :------------------------------------------- |
+|`opm_mars_nomenclature_polygons`   |              |
+|`opm_mars_contours_200m_lines`     |               |
+|`opm_mars_albedo_tes_7classes`     |                |
+|`opm_mars_contours_200m_polygons`  |             |
 
 
-## Introduction
 
-Below is the list of CartoDB datasets used for the ["Where On Mars"](http://http://openplanetarymap.org/exolss) interactive map.
+# "Where On Mars?" datasets
+
+Below is the list of CARTO datasets used for the ["Where On Mars?"](http://http://openplanetarymap.org/exolss) interactive map. More about the visualisation [here](https://github.com/openplanetary/opm/tree/gh-pages/exolss). 
 
 * You can view and import each of dataset, to create your own map, from this URL:  
 `https://whereonmars.cartodb.com/tables/{table_name}/public`
@@ -13,8 +31,7 @@ Below is the list of CartoDB datasets used for the ["Where On Mars"](http://http
 * You can make SQL API call following this general pattern:  
 `https://whereonmars.cartodb.com:443/api/v2/sql?q=select * from public.{table_name}`
 
-See [CartoDB SQL API](http://docs.cartodb.com/cartodb-platform/sql-api).
-Find below the `table_name` associated to each dataset.
+Note: They are intended to migrate to the OPM Datasets repository.
 
 ## Landing Sites and Context
 

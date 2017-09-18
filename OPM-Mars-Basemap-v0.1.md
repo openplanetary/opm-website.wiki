@@ -34,14 +34,14 @@ Using the [CARTO Map API](https://carto.com/docs/carto-engine/maps-api/). Check 
 
 ### Layers
 
-|Layer    |Name                        | CARTO Dataset                                   | Style     |
-|:------- |:-------------------------- | :---------------------------------------- | :-----------|
-| 5       |Nomenclature                | `opm_mars_nomenclature_polygons`             | [CartoCSS](https://github.com/openplanetary/opm/blob/gh-pages/basemaps/carto/opm_mars_nomenclature_polygons.cartocss) |
-| 4       |Contour Lines               | `opm_mars_contours_200m_lines`               | [CartoCSS](https://github.com/openplanetary/opm/blob/gh-pages/basemaps/carto/opm_mars_contours_200m_lines.cartocss) |
-| 3       |Albedo                      | `opm_mars_albedo_tes_7classes`               | [CartoCSS](https://github.com/openplanetary/opm/blob/gh-pages/basemaps/carto/opm_mars_albedo_tes_7classes.cartocss) |
-| 2       |Color-coded Topography      | `opm_mars_contours_200m_polygons`            | [CartoCSS](https://github.com/openplanetary/opm/blob/gh-pages/basemaps/carto/opm_mars_nomenclature_polygons.cartocss) |
-| 1       |Hillshade basemap         |          |  |
-| 0       |Plain color         |             |  |
+|Layer    |Name                        | CARTO Dataset                                   | Style       | SQL Query |
+|:------- |:-------------------------- | :---------------------------------------------- | :-----------| :-----------|
+| 5       |Nomenclature                | `opm_mars_nomenclature_polygons`                | [CartoCSS](https://github.com/openplanetary/opm/blob/gh-pages/basemaps/carto/opm_mars_nomenclature_polygons.cartocss) | `*` |
+| 4       |Contour Lines               | `opm_mars_contours_200m_lines`                  | [CartoCSS](https://github.com/openplanetary/opm/blob/gh-pages/basemaps/carto/opm_mars_contours_200m_lines.cartocss) | `*` |
+| 3       |Albedo                      | `opm_mars_albedo_tes_7classes`                  | [CartoCSS](https://github.com/openplanetary/opm/blob/gh-pages/basemaps/carto/opm_mars_albedo_tes_7classes.cartocss) | `*` |
+| 2       |Color-coded Topography      | `opm_mars_contours_200m_polygons`               | [CartoCSS](https://github.com/openplanetary/opm/blob/gh-pages/basemaps/carto/opm_mars_nomenclature_polygons.cartocss) | `*` |
+| 1       |Hillshade basemap           |                                                 |      | `*` |
+| 0       |Plain color                 |                                                 |      | `*` |
 
 ## Why we made it
 

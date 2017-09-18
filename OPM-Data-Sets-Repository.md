@@ -21,6 +21,8 @@ Using the [CARTO SQL API](https://docs.carto.com/cartodb-platform/sql-api.html) 
 
 More data sets are available from: https://openplanetary.carto.com/datasets
 
+![opm-datasets-snapshot](https://github.com/openplanetary/opm/blob/gh-pages/docs/opm-datasets-snapshot.png)
+
 
 ## "Where On Mars?" datasets
 

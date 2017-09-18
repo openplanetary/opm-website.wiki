@@ -12,7 +12,7 @@ Below is the list of the OPM CARTO datasets used for the creation of the [OPM Ma
 
 Using the [CARTO SQL API](https://docs.carto.com/cartodb-platform/sql-api.html) you can perform any SQL query to either yours or other users tables.
 
-|Dataset                            | Description                                  | Source |
+|table_name                         | Description                                  | Source |
 |:--------------------------------- | :------------------------------------------- | :----- |
 |`opm_mars_nomenclature_polygons`   | IAU Mars Nomenclature (polygons)             | USGS   |
 |`opm_mars_albedo_tes_7classes`     | Mars TES Bolometric Albedo Global Map        | USGS   |

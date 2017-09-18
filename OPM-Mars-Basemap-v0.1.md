@@ -25,12 +25,14 @@ https://github.com/openplanetary/opm/blob/gh-pages/basemaps/carto/opm-mars-basem
 
 ### Layers
 
-|Name                        | Dataset                                   | Style     |
-|:-------------------------- | :------------------------------------------- | :-----------|
-|Nomenclature                | `opm_mars_nomenclature_polygons`             | [CartoCSS](https://github.com/openplanetary/opm/blob/gh-pages/basemaps/carto/opm_mars_nomenclature_polygons.cartocss) |
-|Contour Lines               | `opm_mars_contours_200m_lines`               | [CartoCSS](https://github.com/openplanetary/opm/blob/gh-pages/basemaps/carto/opm_mars_contours_200m_lines.cartocss) |
-|Albedo                      | `opm_mars_albedo_tes_7classes`               | [CartoCSS](https://github.com/openplanetary/opm/blob/gh-pages/basemaps/carto/opm_mars_albedo_tes_7classes.cartocss) |
-|Color-coded Topography      | `opm_mars_contours_200m_polygons`            | [CartoCSS](https://github.com/openplanetary/opm/blob/gh-pages/basemaps/carto/opm_mars_nomenclature_polygons.cartocss) |
+|Layer ID |Name                        | Dataset                                   | Style     |
+|:------- |:-------------------------- | :---------------------------------------- | :-----------|
+| 5       |Nomenclature                | `opm_mars_nomenclature_polygons`             | [CartoCSS](https://github.com/openplanetary/opm/blob/gh-pages/basemaps/carto/opm_mars_nomenclature_polygons.cartocss) |
+| 4       |Contour Lines               | `opm_mars_contours_200m_lines`               | [CartoCSS](https://github.com/openplanetary/opm/blob/gh-pages/basemaps/carto/opm_mars_contours_200m_lines.cartocss) |
+| 3       |Albedo                      | `opm_mars_albedo_tes_7classes`               | [CartoCSS](https://github.com/openplanetary/opm/blob/gh-pages/basemaps/carto/opm_mars_albedo_tes_7classes.cartocss) |
+| 2       |Color-coded Topography      | `opm_mars_contours_200m_polygons`            | [CartoCSS](https://github.com/openplanetary/opm/blob/gh-pages/basemaps/carto/opm_mars_nomenclature_polygons.cartocss) |
+| 1       |Hillshade Map         |          |  |
+| 0       |Plain         |             |  |
 
 ## Why we made it
 

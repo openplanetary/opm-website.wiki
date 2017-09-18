@@ -17,24 +17,20 @@ Labels only:
 
 ## How it was made
 
-Built in CARTO Builder using OPM Datasets, [Mars Basemap v0.1 Map](
-https://openplanetary.carto.com/u/nmanaud/builder/af8e2302-20a5-45f0-b182-b5d58659d8c1/embed)
+Built in CARTO Builder using [OPM Datasets](https://github.com/openplanetary/opm/wiki/OPM-Data-Sets-Repository), see [Mars Basemap v0.1](
+https://openplanetary.carto.com/u/nmanaud/builder/af8e2302-20a5-45f0-b182-b5d58659d8c1/embed) Map.
 
 Using the CARTO Map API:
 https://github.com/openplanetary/opm/blob/gh-pages/basemaps/carto/opm-mars-basemap-v0.1.json
-
 
 ### Layers
 
 |Name                        | Dataset                                   | Style     |
 |:-------------------------- | :------------------------------------------- | :-----------|
-|Nomenclature                | `opm_mars_nomenclature_polygons`             |         |
-|Contour Lines               | `opm_mars_contours_200m_lines`               |          |
-|Albedo                      | `opm_mars_albedo_tes_7classes`               |          |
-|Color-coded Topography      | `opm_mars_contours_200m_polygons`            |          |
-
-
-
+|Nomenclature                | `opm_mars_nomenclature_polygons`             | [CartoCSS](https://github.com/openplanetary/opm/blob/gh-pages/basemaps/carto/opm_mars_nomenclature_polygons.cartocss) |
+|Contour Lines               | `opm_mars_contours_200m_lines`               | [CartoCSS](https://github.com/openplanetary/opm/blob/gh-pages/basemaps/carto/opm_mars_contours_200m_lines.cartocss) |
+|Albedo                      | `opm_mars_albedo_tes_7classes`               | [CartoCSS](https://github.com/openplanetary/opm/blob/gh-pages/basemaps/carto/opm_mars_albedo_tes_7classes.cartocss) |
+|Color-coded Topography      | `opm_mars_contours_200m_polygons`            | [CartoCSS](https://github.com/openplanetary/opm/blob/gh-pages/basemaps/carto/opm_mars_nomenclature_polygons.cartocss) |
 
 ## Why we made it
 

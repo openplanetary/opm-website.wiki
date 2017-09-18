@@ -1,5 +1,9 @@
 _Under construction..._
 
+![opm-web-app-concept](https://github.com/openplanetary/opm/blob/gh-pages/docs/opm-web-app-concept.png)
+
+### To Dos
+
 - [x] Setup Heroku (openplanetary.heroku.com) + 2 users
 - [x] Getting the sandbox working on Heroku
 - [ ] Setup https redirect

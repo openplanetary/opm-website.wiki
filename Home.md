@@ -12,6 +12,8 @@ Main components of the platform:
 
 ![](https://github.com/openplanetary/opm/blob/gh-pages/docs/opm-platform-concept.png)
 
+See examples of 3rd-party applications being discussed: [OPM Use Cases](https://github.com/openplanetary/opm/wiki/OPM-Use-Cases)
+
 ### Useful links
 
 - Website: http://openplanetarymap.org

@@ -4,6 +4,7 @@ Accessible programmatically, the OPM platform is intended to appeal to and enabl
 * OPM basemaps for the [VESPA](http://vespa.obspm.fr) map-based mobile app 
 * OPM as resource for the [STORIES](http://www.storiesoftomorrow.eu) project
 * OPM platform as backend DB for the [Integrated Database of Planetary Features](https://planetarydatabase.wordpress.com)
+* OPM platform as backend DB for the [OP Geometrics](https://github.com/openplanetary/op-geometrics) project
 * OPM as repository for [MarsCityDesign](https://www.marscitydesign.com) projects
 * ...
 

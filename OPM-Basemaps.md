@@ -6,7 +6,7 @@ You can also [explore our basemaps](http://openplanetarymap.org/basemaps) with t
 
 ## Global Moon Basemaps
 
-### Lunar Hillshaded Albedo Basemap
+### Lunar Hillshaded Albedo Basemap (NEW!)
 
 This basemap is a blend between Lunar LOLA Hillshade and Albedo DAM map products.
 

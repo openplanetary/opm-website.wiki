@@ -29,7 +29,7 @@ More data sets are available from: https://openplanetary.carto.com/datasets
 
 ### "Where On Mars?" datasets
 
-Below is the list of CARTO datasets used for the ["Where On Mars?"](http://http://openplanetarymap.org/exolss) interactive map. More about the visualisation [here](https://github.com/openplanetary/opm/tree/gh-pages/exolss). 
+Below is the list of CARTO datasets used for the ["Where On Mars?"](http://openplanetarymap.org/exolss) interactive map. More about the visualisation [here](https://github.com/openplanetary/opm/tree/gh-pages/exolss). 
 
 * You can view and import each of dataset, to create your own map, from this URL:  
 `https://whereonmars.cartodb.com/tables/{table_name}/public`

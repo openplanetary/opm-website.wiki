@@ -1,3 +1,5 @@
+_Note: we are migrating all datasets to the OPM CARTO 'opmbuilder' account._
+
 All OPM data sets are available from: https://openplanetary.carto.com/datasets
 
 ## OPM Datasets

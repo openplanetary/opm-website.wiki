@@ -1,5 +1,5 @@
 _Note (May 13, 2018): we are migrating all datasets to the OPM CARTO 'opmbuilder' account._
-_5 new lunar datasets are available (prefixed with opm_301)_
+_6 new lunar datasets are available (prefixed with opm_301)_
 
 All OPM data sets are available from: https://openplanetary.carto.com/datasets
 

@@ -4,6 +4,20 @@ All our global basemaps are available for use in CartoDB Builder, or your mappin
 
 You can also [explore our basemaps](http://openplanetarymap.org/basemaps) with this Leaflet example (use the layer selector top right).
 
+## Global Moon Basemaps
+
+### Lunar Hillshaded Albedo Basemap
+
+This basemap is a blend between Lunar LOLA Hillshade and Albedo DAM map products.
+
+URL: **`https://s3.amazonaws.com/opmbuilder/301_moon/tiles/w/hillshaded-albedo/{z}/{x}/{y}.png`**  
+Attribution: LOLA/USGS  
+Source: [USGS](https://astrogeology.usgs.gov/search/map/Moon/LMMP/LOLA-derived/Lunar_LRO_LOLA_Shade_Global_128ppd_v04), [USGS](ftp://pdsimage2.wr.usgs.gov/pub/pigpen/moon/albedo/LOLA_DAM)
+
+![lunar-hillshaded-albedo](https://s3.amazonaws.com/opmbuilder/301_moon/tiles/w/hillshaded-albedo/0/0/0.png)
+![lunar-hillshaded-albedo](https://s3.amazonaws.com/opmbuilder/301_moon/tiles/w/hillshaded-albedo/3/2/3.png)
+
+
 ## Global Mars Basemaps
 
 These basemaps are suited for use in CartoDB Builder.  
@@ -133,3 +147,4 @@ Basemap ID:
 
 Attribution: NASA/HIRISE  
 Source: http://www.uahirise.org/anazitisi.php
+***

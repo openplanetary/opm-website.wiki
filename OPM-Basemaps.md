@@ -26,21 +26,21 @@ They are all in Web Mercator projection and covering the entire surface of Mars.
 ### OPM Mars Basemap v0.1 (vector-based)
 
 #### With labels
-URL: **`https://cartocdn-gusc.global.ssl.fastly.net/nmanaud/api/v1/map/named/opm-mars-basemap-v0-1/all/{z}/{x}/{y}.png`**  
+URL: **`https://cartocdn-gusc.global.ssl.fastly.net/opmbuilder/api/v1/map/named/opm-mars-basemap-v0-1/all/{z}/{x}/{y}.png`**  
 Attribution: OpenPlaneraryMap  
 Source: see [OPM Mars Basemap v0.1](https://github.com/openplanetary/opm/wiki/OPM-Mars-Basemap-v0.1)
 
-![OPM Mars Basemap v0.1](https://cartocdn-gusc.global.ssl.fastly.net/nmanaud/api/v1/map/named/opm-mars-basemap-v0-1/all/0/0/0.png)
-![OPM Mars Basemap v0.1](https://cartocdn-gusc.global.ssl.fastly.net/nmanaud/api/v1/map/named/opm-mars-basemap-v0-1/all/3/2/3.png)
+![OPM Mars Basemap v0.1](https://cartocdn-gusc.global.ssl.fastly.net/opmbuilder/api/v1/map/named/opm-mars-basemap-v0-1/all/0/0/0.png)
+![OPM Mars Basemap v0.1](https://cartocdn-gusc.global.ssl.fastly.net/opmbuilder/api/v1/map/named/opm-mars-basemap-v0-1/all/3/2/3.png)
 
 #### No labels
 
-URL: **`https://cartocdn-gusc.global.ssl.fastly.net/nmanaud/api/v1/map/named/opm-mars-basemap-v0-1/0,1,2,3,4/{z}/{x}/{y}.png`**  
+URL: **`https://cartocdn-gusc.global.ssl.fastly.net/opmbuilder/api/v1/map/named/opm-mars-basemap-v0-1/0,1,2,3,4/{z}/{x}/{y}.png`**  
 Attribution: OpenPlaneraryMap  
 Source: see [OPM Mars Basemap v0.1](https://github.com/openplanetary/opm/wiki/OPM-Mars-Basemap-v0.1)
 
-![OPM Mars Basemap v0.1](https://cartocdn-gusc.global.ssl.fastly.net/nmanaud/api/v1/map/named/opm-mars-basemap-v0-1/0,1,2,3,4/0/0/0.png)
-![OPM Mars Basemap v0.1](https://cartocdn-gusc.global.ssl.fastly.net/nmanaud/api/v1/map/named/opm-mars-basemap-v0-1/0,1,2,3,4/3/2/3.png)
+![OPM Mars Basemap v0.1](https://cartocdn-gusc.global.ssl.fastly.net/opmbuilder/api/v1/map/named/opm-mars-basemap-v0-1/0,1,2,3,4/0/0/0.png)
+![OPM Mars Basemap v0.1](https://cartocdn-gusc.global.ssl.fastly.net/opmbuilder/api/v1/map/named/opm-mars-basemap-v0-1/0,1,2,3,4/3/2/3.png)
 
 #### Labels only
 
@@ -48,8 +48,8 @@ URL: **`https://cartocdn-gusc.global.ssl.fastly.net/nmanaud/api/v1/map/named/opm
 Attribution: OpenPlaneraryMap  
 Source: see [OPM Mars Basemap v0.1](https://github.com/openplanetary/opm/wiki/OPM-Mars-Basemap-v0.1)
 
-![OPM Mars Basemap v0.1](https://cartocdn-gusc.global.ssl.fastly.net/nmanaud/api/v1/map/named/opm-mars-basemap-v0-1/0,5/0/0/0.png)
-![OPM Mars Basemap v0.1](https://cartocdn-gusc.global.ssl.fastly.net/nmanaud/api/v1/map/named/opm-mars-basemap-v0-1/0,5/3/2/3.png)
+![OPM Mars Basemap v0.1](https://cartocdn-gusc.global.ssl.fastly.net/opmbuilder/api/v1/map/named/opm-mars-basemap-v0-1/0,5/0/0/0.png)
+![OPM Mars Basemap v0.1](https://cartocdn-gusc.global.ssl.fastly.net/opmbuilder/api/v1/map/named/opm-mars-basemap-v0-1/0,5/3/2/3.png)
 
 ### Shaded Grayscale MOLA Elevation
 

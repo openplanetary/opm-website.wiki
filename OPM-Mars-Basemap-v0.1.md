@@ -1,4 +1,6 @@
-_First draft of a vector-based basemap of Mars intended to enable overlay of various thematic location data and improve overall user experience (release date: 18 Sep 2017)._
+Change log:
+* _First draft of a vector-based basemap of Mars intended to enable overlay of various thematic location data and improve overall user experience (release date: 18 Sep 2017)._
+* _Updated URLs_ (24 Aug 2018)
 
 ## How to use it
 

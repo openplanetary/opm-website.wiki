@@ -11,16 +11,16 @@ Below is the list of the OPM CARTO datasets used for the creation of the [OPM Ma
 `https://openplanetary.carto.com/u/nmanaud/tables/{table_name}/public`
 
 * You can make SQL API call following this general pattern:  
-`https://nmanaud.carto.com:443/api/v2/sql?q=select * from nmanaud.{table_name}`
+`https://opmbuilder.carto.com:443/api/v2/sql?q=select * from nmanaud.{table_name}`
 
 Using the [CARTO SQL API](https://docs.carto.com/cartodb-platform/sql-api.html) you can perform any SQL query to either yours or other users tables.
 
 |table_name                         | Description                                  | Source |
 |:--------------------------------- | :------------------------------------------- | :----- |
-|`opm_mars_nomenclature_polygons`   | IAU Mars Nomenclature (polygons)             | USGS   |
-|`opm_mars_albedo_tes_7classes`     | Mars TES Bolometric Albedo Global Map        | USGS   |
-|`opm_mars_contours_200m_lines`     | MOLA 128ppd Merge 64ppd Global Contours       | USGS  |
-|`opm_mars_contours_200m_polygons`  | MOLA 128ppd Merge 64ppd Global Closed Contours (polygons) | USGS |
+|`opm_499_mars_nomenclature_polygons`   | IAU Mars Nomenclature (polygons)             | USGS   |
+|`opm_499_mars_albedo_tes_7classes`     | Mars TES Bolometric Albedo Global Map        | USGS   |
+|`opm_499_mars_contours_200m_lines`     | MOLA 128ppd Merge 64ppd Global Contours       | USGS  |
+|`opm_499_mars_contours_200m_polygons`  | MOLA 128ppd Merge 64ppd Global Closed Contours (polygons) | USGS |
 
 More data sets are available from: https://openplanetary.carto.com/datasets
 

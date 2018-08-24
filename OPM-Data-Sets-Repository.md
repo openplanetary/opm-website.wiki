@@ -8,10 +8,10 @@ All OPM data sets are available from: https://openplanetary.carto.com/datasets
 Below is the list of the OPM CARTO datasets used for the creation of the [OPM Mars Basemap v0.1](https://github.com/openplanetary/opm/wiki/OPM-Mars-Basemap-v0.1).
 
 * You can view and import each of dataset, to create your own map, from this URL:  
-`https://openplanetary.carto.com/u/nmanaud/tables/{table_name}/public`
+`https://openplanetary.carto.com/u/opmbuilder/tables/{table_name}/public`
 
 * You can make SQL API call following this general pattern:  
-`https://opmbuilder.carto.com:443/api/v2/sql?q=select * from nmanaud.{table_name}`
+`https://opmbuilder.carto.com:443/api/v2/sql?q=select * from opmbuilder.{table_name}`
 
 Using the [CARTO SQL API](https://docs.carto.com/cartodb-platform/sql-api.html) you can perform any SQL query to either yours or other users tables.
 

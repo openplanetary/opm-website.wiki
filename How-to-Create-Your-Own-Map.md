@@ -15,7 +15,7 @@ If you're more of the hacker type, you can have fun too. See the example of our 
 4. Connect dataset (use the data file(s) you downloaded earlier)
 5. Change basemap to _OPM Mars Basemap v0.1_. When asked for the URL source for your custom basemap, insert this link:
 
-`https://cartocdn-ashbu.global.ssl.fastly.net/nmanaud/api/v1/map/named/opm-mars-basemap-v0-1/all/{z}/{x}/{y}.png`
+`https://cartocdn-gusc.global.ssl.fastly.net/opmbuilder/api/v1/map/named/opm-mars-basemap-v0-1/all/{z}/{x}/{y}.png`
 
 6. Try styling your layer(s)
 7. Publish your map and get a link to share 

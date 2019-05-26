@@ -44,7 +44,7 @@ Source: see [OPM Mars Basemap v0.1](https://github.com/openplanetary/opm/wiki/OP
 
 #### Labels only
 
-URL: **`https://cartocdn-gusc.global.ssl.fastly.net/nmanaud/api/v1/map/named/opm-mars-basemap-v0-1/5/{z}/{x}/{y}.png`**  
+URL: **`https://cartocdn-gusc.global.ssl.fastly.net/opmbuilder/api/v1/map/named/opm-mars-basemap-v0-1/5/{z}/{x}/{y}.png`**  
 Attribution: OpenPlaneraryMap  
 Source: see [OPM Mars Basemap v0.1](https://github.com/openplanetary/opm/wiki/OPM-Mars-Basemap-v0.1)
 
